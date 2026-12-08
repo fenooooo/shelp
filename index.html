@@ -45,6 +45,27 @@ h2{font-size:1.6rem;margin:0 0 20px}
 footer{border-top:1px solid var(--line);padding:28px 0;font-size:.85rem;color:var(--muted)}
 footer p{margin:0 0 10px}
 summary{cursor:pointer;font-weight:600}
+html{scroll-behavior:smooth}
+.hero{position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.28;animation:float 9s ease-in-out infinite alternate}
+.hero::before{width:320px;height:320px;background:#1F5FD6;top:-120px;right:-80px}
+.hero::after{width:220px;height:220px;background:#F28C28;bottom:-110px;left:-60px;animation-delay:-4s}
+.hero .wrap{position:relative;z-index:1}
+.hero .wrap>*{animation:rise .7s ease both}
+.hero .wrap>:nth-child(2){animation-delay:.1s}.hero .wrap>:nth-child(3){animation-delay:.2s}.hero .wrap>:nth-child(4){animation-delay:.3s}
+.accent{background:linear-gradient(#F28C28,#F28C28) left bottom/100% .12em no-repeat;white-space:nowrap}
+.btn,.card{transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.primary:hover{box-shadow:0 10px 24px rgba(31,95,214,.35)}
+.card:hover{transform:translateY(-4px);border-color:#1F5FD6;box-shadow:0 12px 28px rgba(31,95,214,.14)}
+.ico{width:44px;height:44px;padding:10px;margin-bottom:12px;border-radius:12px;background:rgba(31,95,214,.12);fill:none;stroke:var(--link);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.js .reveal.in{opacity:1;transform:none}
+.bar{display:none}
+@media(max-width:640px){body{padding-bottom:76px}.bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:3;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}.bar .btn{flex:1}}
+@keyframes float{to{transform:translate(-30px,30px) scale(1.15)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -65,7 +86,7 @@ Shelp
 <main>
 <div class="hero">
 <div class="wrap">
-<h1>Dépannage informatique à domicile à Lille</h1>
+<h1>Dépannage informatique à domicile <span class="accent">à Lille</span></h1>
 <p class="lead">Ordinateur lent, virus, imprimante ou Wi-Fi capricieux : je viens chez vous ou je récupère votre ordinateur pour m'en occuper, et je vous explique sans jargon.</p>
 <div class="actions">
 <a class="btn primary" href="tel:+33743702064">07 43 70 20 64</a>
@@ -79,8 +100,8 @@ Shelp
 <div class="wrap">
 <h2>Comme ça vous arrange</h2>
 <div class="grid">
-<div class="card"><h3>Chez vous</h3><p>Je me déplace et je règle le problème sur place.</p></div>
-<div class="card"><h3>Je récupère votre ordinateur</h3><p>Je m'en occupe chez moi, puis je vous le rends. Récupération et retour inclus, même tarif.</p></div>
+<div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg><h3>Chez vous</h3><p>Je me déplace et je règle le problème sur place.</p></div>
+<div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM2 20h20"/></svg><h3>Je récupère votre ordinateur</h3><p>Je m'en occupe chez moi, puis je vous le rends. Récupération et retour inclus, même tarif.</p></div>
 </div>
 </div>
 </section>
@@ -89,10 +110,10 @@ Shelp
 <div class="wrap">
 <h2>Ce que je règle</h2>
 <div class="grid">
-<div class="card"><h3>Virus et publicités</h3><p>Nettoyage et sécurisation de votre appareil.</p></div>
-<div class="card"><h3>Ordinateur qui rame</h3><p>Optimisation PC et Mac pour retrouver de la vitesse.</p></div>
-<div class="card"><h3>Box, Wi-Fi, imprimante</h3><p>Remise en route de votre connexion et de vos appareils.</p></div>
-<div class="card"><h3>Installation et prise en main</h3><p>Nouvel appareil, logiciels, transfert de vos photos et documents.</p></div>
+<div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></svg><h3>Virus et publicités</h3><p>Nettoyage et sécurisation de votre appareil.</p></div>
+<div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><h3>Ordinateur qui rame</h3><p>Optimisation PC et Mac pour retrouver de la vitesse.</p></div>
+<div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0M12 20h.01"/></svg><h3>Box, Wi-Fi, imprimante</h3><p>Remise en route de votre connexion et de vos appareils.</p></div>
+<div class="card"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg><h3>Installation et prise en main</h3><p>Nouvel appareil, logiciels, transfert de vos photos et documents.</p></div>
 </div>
 <p class="note">Partie logicielle uniquement : pas de réparation de matériel (écran, pièces).</p>
 </div>
@@ -101,7 +122,7 @@ Shelp
 <section class="block" style="background:var(--soft)">
 <div class="wrap grid">
 <div><h2>Tarif</h2><p class="note"><span class="price">40 €</span>la première heure, déplacement inclus, puis 20 € par demi-heure avec votre accord. Prix confirmé avant l'intervention.<br>Diagnostic seul : 20 € si la panne est matérielle ou ne peut pas être réglée.</p></div>
-<div><h2>Horaires</h2><p class="note">Du lundi au vendredi de 18h à 21h<br>Le samedi de 9h à 18h</p></div>
+<div><h2>Horaires</h2><p class="note"><strong>Appels et SMS</strong><br>Du lundi au samedi, de 9h à 20h</p><p class="note"><strong>Interventions</strong><br>En semaine de 18h à 21h, le samedi de 9h à 18h</p></div>
 <div><h2>Secteur</h2><p class="note">Lille, Lomme, La Madeleine, Lambersart, Marcq-en-Barœul, Villeneuve-d'Ascq, Roubaix, Tourcoing et environs.</p></div>
 </div>
 </section>
@@ -115,6 +136,10 @@ Shelp
 
 <script>
 document.getElementById('theme').addEventListener('click',function(){var r=document.documentElement,n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
+</script>
+<div class="bar"><a class="btn primary" href="tel:+33743702064">Appeler</a><a class="btn secondary" href="sms:+33743702064">Envoyer un SMS</a></div>
+<script>
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');var io=new IntersectionObserver(function(l){l.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll('section .wrap').forEach(function(el){el.classList.add('reveal');io.observe(el)})}
 </script>
 </body>
 </html>
