@@ -4,138 +4,117 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shelp – Informaticien à domicile à Lille</title>
-<meta name="description" content="Shelp, dépannage informatique à domicile à Lille et dans la métropole : virus, ordinateur lent, nouvel appareil, box, Wi-Fi, imprimante. Appelez le 07 43 70 20 64.">
+<meta name="description" content="Shelp, dépannage informatique à domicile à Lille et dans la métropole : virus, ordinateur lent, box, Wi-Fi, imprimante, ou récupération de votre PC. Appelez le 07 43 70 20 64.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 112 112'%3E%3Crect x='4' y='4' width='104' height='104' rx='28' fill='%231F5FD6'/%3E%3Ctext x='56' y='78' text-anchor='middle' font-family='Arial' font-weight='700' font-size='68' fill='white'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>body{margin:0}a{color:#1F5FD6}a:hover{color:#15479F}</style>
+<script>
+(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();
+</script>
+<style>
+:root{--bg:#fff;--soft:#F6F8FC;--text:#0B1B3A;--muted:#3B4A66;--line:#E3E8F2;--link:#1F5FD6}
+[data-theme=dark]{--bg:#0B1220;--soft:#121C30;--text:#EEF2FA;--muted:#AAB6CC;--line:#243250;--link:#8AB0FF;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+a{color:var(--link)}
+h1,h2,.brand{font-family:'Space Grotesk',sans-serif;letter-spacing:-.5px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+header .wrap{display:flex;align-items:center;gap:10px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:24px;color:var(--text);text-decoration:none;margin-right:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1.5px solid transparent}
+.primary{background:#1F5FD6;color:#fff}
+.secondary{border-color:var(--line);color:var(--text);background:var(--bg)}
+header .btn{min-height:44px;padding:10px 16px}
+#theme{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer;display:grid;place-items:center}
+#theme .sun,[data-theme=dark] #theme .moon{display:none}
+[data-theme=dark] #theme .sun{display:block}
+.hero{background:var(--soft);padding:56px 0}
+h1{font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.1;margin:0 0 16px}
+.lead{font-size:1.15rem;color:var(--muted);max-width:620px;margin:0 0 24px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.proof{margin:20px 0 0;color:var(--muted);font-size:.95rem}
+section.block{padding:48px 0}
+h2{font-size:1.6rem;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.1rem}
+.card p,.note{margin:0;color:var(--muted)}
+.note{margin-top:14px;font-size:.9rem}
+.price{font-family:'Space Grotesk',sans-serif;font-size:2.2rem;font-weight:700;color:var(--text);display:block}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:.85rem;color:var(--muted)}
+footer p{margin:0 0 10px}
+summary{cursor:pointer;font-weight:600}
+</style>
 </head>
 <body>
-<div style="font-family: Inter, sans-serif; color: #0B1B3A; background: #FFFFFF; line-height: 1.5">
-
-<header style="border-bottom: 1px solid #E3E8F2; background: #FFFFFF">
-<div style="max-width: 1120px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #0B1B3A">
-<svg width="44" height="44" viewBox="0 0 112 112" role="img" aria-label="Logo Shelp">
-<rect x="4" y="4" width="104" height="104" rx="28" fill="#1F5FD6"></rect>
-<text x="56" y="78" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="68" fill="#FFFFFF">S</text>
-<circle cx="92" cy="20" r="13" fill="#F28C28" stroke="#FFFFFF" stroke-width="5"></circle>
-</svg>
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -1px">Shelp</span>
+<header>
+<div class="wrap">
+<a class="brand" href="#">
+<svg width="38" height="38" viewBox="0 0 112 112" aria-hidden="true"><rect x="4" y="4" width="104" height="104" rx="28" fill="#1F5FD6"/><text x="56" y="78" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="68" fill="#fff">S</text><circle cx="92" cy="20" r="13" fill="#F28C28" stroke="#fff" stroke-width="5"/></svg>
+Shelp
 </a>
-<a href="tel:+33743702064" style="display: inline-flex; align-items: center; gap: 8px; background: #1F5FD6; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 12px; min-height: 44px; box-sizing: border-box">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"></path></svg>
-07 43 70 20 64
-</a>
+<button id="theme" type="button" aria-label="Activer ou désactiver le mode sombre">
+<svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+<svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<a class="btn primary" href="tel:+33743702064">Appeler</a>
 </div>
 </header>
 
-<section style="background: #F6F8FC">
-<div style="max-width: 1120px; margin: 0 auto; padding: 80px 24px 72px; display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-weight: 600; color: #1F5FD6">Lille et métropole · Interventions à domicile</p>
-<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.1; letter-spacing: -1px; max-width: 820px">Votre informaticien à domicile, qui explique sans jargon.</h1>
-<p style="margin: 0; font-size: 1.2rem; color: #3B4A66; max-width: 680px">Ordinateur lent, virus, nouvel appareil à installer, box ou imprimante capricieuse : je viens chez vous et je règle le problème, avec un prix annoncé avant l'intervention.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
-<a href="tel:+33743702064" style="display: inline-flex; align-items: center; background: #1F5FD6; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 1.05rem; padding: 14px 24px; border-radius: 12px; min-height: 48px; box-sizing: border-box">Appeler le 07 43 70 20 64</a>
-<a href="sms:+33743702064" style="display: inline-flex; align-items: center; background: #FFFFFF; color: #0B1B3A; text-decoration: none; font-weight: 600; font-size: 1.05rem; padding: 14px 24px; border-radius: 12px; border: 1.5px solid #C9D3E6; min-height: 48px; box-sizing: border-box">Envoyer un SMS</a>
+<main>
+<div class="hero">
+<div class="wrap">
+<h1>Dépannage informatique à domicile à Lille</h1>
+<p class="lead">Ordinateur lent, virus, imprimante ou Wi-Fi capricieux : je viens chez vous ou je récupère votre ordinateur pour m'en occuper, et je vous explique sans jargon.</p>
+<div class="actions">
+<a class="btn primary" href="tel:+33743702064">07 43 70 20 64</a>
+<a class="btn secondary" href="sms:+33743702064">Envoyer un SMS</a>
 </div>
-<p style="margin: 0; color: #3B4A66; font-size: 0.95rem">Noté 4,8/5 sur Google (16 avis) · Lun–ven 18h–21h, samedi 9h–18h</p>
+<p class="proof">★ 4,8/5 sur Google (16 avis)</p>
 </div>
-</section>
+</div>
 
-<section>
-<div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 2rem; letter-spacing: -0.5px">Ce que je fais pour vous</h2>
-<p style="margin: 0; color: #3B4A66">Uniquement la partie logicielle : pas de réparation de matériel (écran, pièces).</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
-<div style="border: 1px solid #E3E8F2; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-size: 1.15rem">Suppression de virus</h3>
-<p style="margin: 0; color: #3B4A66">Virus, publicités envahissantes, logiciels indésirables : je nettoie et je sécurise votre appareil.</p>
-</div>
-<div style="border: 1px solid #E3E8F2; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-size: 1.15rem">Ordinateur qui rame</h3>
-<p style="margin: 0; color: #3B4A66">Remise en forme complète : démarrage, mises à jour, programmes inutiles. PC et Mac.</p>
-</div>
-<div style="border: 1px solid #E3E8F2; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-size: 1.15rem">Nouvel appareil</h3>
-<p style="margin: 0; color: #3B4A66">Installation, configuration et transfert de vos photos, documents et comptes depuis l'ancien.</p>
-</div>
-<div style="border: 1px solid #E3E8F2; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-size: 1.15rem">Box, Wi-Fi, imprimante</h3>
-<p style="margin: 0; color: #3B4A66">Connexion internet, réseau Wi-Fi, imprimante ou TV connectée qui ne veut rien savoir.</p>
-</div>
-<div style="border: 1px solid #E3E8F2; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-size: 1.15rem">Logiciels et mises à jour</h3>
-<p style="margin: 0; color: #3B4A66">Installation et réglage de vos logiciels, de la bureautique aux applis du quotidien.</p>
-</div>
-<div style="border: 1px solid #E3E8F2; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-size: 1.15rem">Accompagnement</h3>
-<p style="margin: 0; color: #3B4A66">Smartphone, mails, démarches en ligne, arnaques à éviter : je vous montre à votre rythme.</p>
-</div>
+<section class="block" style="padding-bottom:0">
+<div class="wrap">
+<h2>Comme ça vous arrange</h2>
+<div class="grid">
+<div class="card"><h3>Chez vous</h3><p>Je me déplace et je règle le problème sur place.</p></div>
+<div class="card"><h3>Je récupère votre ordinateur</h3><p>Je m'en occupe chez moi, puis je vous le rends prêt à l'emploi.</p></div>
 </div>
 </div>
 </section>
 
-<section style="background: #F6F8FC">
-<div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 32px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 2rem; letter-spacing: -0.5px">Comment ça se passe</h2>
-<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
-<li style="background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.6rem; color: #1F5FD6">1</span>
-<strong style="font-size: 1.1rem">Vous m'appelez ou m'écrivez</strong>
-<span style="color: #3B4A66">Vous m'expliquez le souci avec vos mots, je vous dis si je peux aider et à quel prix.</span>
-</li>
-<li style="background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.6rem; color: #1F5FD6">2</span>
-<strong style="font-size: 1.1rem">Je viens chez vous</strong>
-<span style="color: #3B4A66">En soirée ou le samedi, au créneau qui vous arrange. Je sauvegarde vos données avant d'intervenir.</span>
-</li>
-<li style="background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
-<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.6rem; color: #1F5FD6">3</span>
-<strong style="font-size: 1.1rem">C'est réglé, et vous comprenez pourquoi</strong>
-<span style="color: #3B4A66">Je vous explique ce que j'ai fait et comment éviter que ça recommence.</span>
-</li>
-</ol>
+<section class="block">
+<div class="wrap">
+<h2>Ce que je règle</h2>
+<div class="grid">
+<div class="card"><h3>Virus et publicités</h3><p>Nettoyage et sécurisation de votre appareil.</p></div>
+<div class="card"><h3>Ordinateur qui rame</h3><p>Optimisation PC et Mac pour retrouver de la vitesse.</p></div>
+<div class="card"><h3>Box, Wi-Fi, imprimante</h3><p>Remise en route de votre connexion et de vos appareils.</p></div>
+<div class="card"><h3>Installation et prise en main</h3><p>Nouvel appareil, logiciels, transfert de vos photos et documents.</p></div>
+</div>
+<p class="note">Partie logicielle uniquement : pas de réparation de matériel (écran, pièces).</p>
 </div>
 </section>
 
-<section>
-<div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 1.6rem">Zone d'intervention</h2>
-<p style="margin: 0; color: #3B4A66">Lille, Lomme, La Madeleine, Lambersart, Marcq-en-Barœul, Villeneuve-d'Ascq, Roubaix, Tourcoing. Une autre commune de la métropole ? Appelez, on en parle.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 1.6rem">Horaires</h2>
-<p style="margin: 0; color: #3B4A66">Du lundi au vendredi de 18h à 21h<br>Le samedi de 9h à 18h<br>Fermé le dimanche</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 1.6rem">Tarifs</h2>
-<p style="margin: 0; color: #3B4A66">40 € la première heure, déplacement inclus, puis 20 € par demi-heure. Prix confirmé au téléphone avant chaque intervention, sans surprise.</p>
-</div>
+<section class="block" style="background:var(--soft)">
+<div class="wrap grid">
+<div><h2>Tarif</h2><p class="note"><span class="price">40 €</span>la première heure, déplacement inclus, puis 20 € par demi-heure. Prix confirmé avant l'intervention.</p></div>
+<div><h2>Horaires</h2><p class="note">Du lundi au vendredi de 18h à 21h<br>Le samedi de 9h à 18h</p></div>
+<div><h2>Secteur</h2><p class="note">Lille, Lomme, La Madeleine, Lambersart, Marcq-en-Barœul, Villeneuve-d'Ascq, Roubaix, Tourcoing et environs.</p></div>
 </div>
 </section>
+</main>
 
-<section style="background: #1F5FD6">
-<div style="max-width: 1120px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
-<div style="display: flex; flex-direction: column; gap: 8px; color: #FFFFFF">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 2rem; letter-spacing: -0.5px">Un souci informatique ?</h2>
-<p style="margin: 0; font-size: 1.1rem; color: #E6EEFF">Appelez ou envoyez un SMS, je vous réponds rapidement.</p>
-</div>
-<a href="tel:+33743702064" style="display: inline-flex; align-items: center; background: #FFFFFF; color: #0B1B3A; text-decoration: none; font-weight: 700; font-size: 1.15rem; padding: 16px 28px; border-radius: 12px; min-height: 52px; box-sizing: border-box">07 43 70 20 64</a>
-</div>
-</section>
-
-<footer style="border-top: 1px solid #E3E8F2">
-<div style="max-width: 1120px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.9rem; color: #4A5875">
-<span>Shelp – Jules Smogor, entrepreneur individuel · SIRET 848 635 470 00034</span>
-<span>Dépannage informatique à domicile · Lille et métropole</span>
-<span style="flex-basis: 100%"><strong>Médiation de la consommation</strong> : en cas de litige, adressez d'abord une réclamation écrite à <a href="mailto:contact@shelp.eu">contact@shelp.eu</a>. Sans solution amiable, vous pouvez saisir gratuitement le médiateur de la consommation : CM2C, 49 rue de Ponthieu, 75008 Paris, <a href="https://www.cm2c.net">www.cm2c.net</a>.</span>
+<footer>
+<div class="wrap">
+<p>Shelp – Jules Smogor, entrepreneur individuel · <a href="mentions-legales.html">Mentions légales et médiation</a></p>
 </div>
 </footer>
 
-</div>
+<script>
+document.getElementById('theme').addEventListener('click',function(){var r=document.documentElement,n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}});
+</script>
 </body>
 </html>
